@@ -21,7 +21,7 @@
 
 - 🌱 I’m currently learning **ML and AWS Cloud**
 
-- 👯 I’m looking to collaborate on **a project realted to AI,ML,DSA and Devops enthusiast**
+- 👯 I’m looking to collaborate on **a project related to AI,ML,DSA and Devops enthusiast**
 
 - 📝 I regularly write articles on [https://dev.to/azaynul10](https://dev.to/azaynul10)
 
